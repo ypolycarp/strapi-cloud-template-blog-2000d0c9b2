@@ -1,0 +1,39 @@
+{
+  "kind": "collectionType",
+  "collectionName": "site_configs",
+  "info": {
+    "singularName": "site-config",
+    "pluralName": "site-configs",
+    "displayName": "site-config"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "sitename": {
+      "type": "string"
+    },
+    "igurl": {
+      "type": "string"
+    },
+    "facebookurl": {
+      "type": "string"
+    },
+    "xurl": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "email"
+    },
+    "address": {
+      "type": "text"
+    },
+    "tiktokurl": {
+      "type": "string"
+    }
+  }
+}
